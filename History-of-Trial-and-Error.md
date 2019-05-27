@@ -1,6 +1,4 @@
-# Why not do it?
-
-### Table Dispatching in Decoding
+## Table Dispatching in Decoding
 
 Tried it, but slow:
 
