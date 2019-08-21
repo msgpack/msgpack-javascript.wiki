@@ -1,3 +1,5 @@
+Results of Benchmarks via jsperf.com
+
 ## as of v1.6.0
 
 https://jsperf.com/msgpack-msgpack
